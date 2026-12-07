@@ -15,4 +15,4 @@ LLM serving (vLLM, KV caching), GPU performance, agent platforms, robotics.
 
 MS in Computer Science, Illinois Institute of Technology.
 
-📫 Reach me on [LinkedIn](YOUR_LINKEDIN_URL)
+📫 Reach me on [LinkedIn](https://www.linkedin.com/in/seshukolli/)
