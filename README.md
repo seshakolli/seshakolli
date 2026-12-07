@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Sesha 👋
 
-<!--
-**seshakolli/seshakolli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ML engineer in Austin, TX, focused on **LLM inference and ML infrastructure**: making models serve faster and cheaper on real hardware.
 
-Here are some ideas to get you started:
+## What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[kv-offload-bench](https://github.com/seshakolli/kv-offload-bench)**: benchmarks of vLLM KV-cache CPU offloading on Modal GPUs. Multi-turn time to first token is about 10x faster (1.5 s to 0.15 s), throughput under concurrent load is 2.2x higher, and the offload buffer turns out to have a size cliff.
+- **[fleetwatch](https://github.com/seshakolli/fleetwatch)**: a ROS 2 fleet monitor for robots.
+
+## Interests
+
+LLM serving (vLLM, KV caching), GPU performance, agent platforms, robotics.
+
+## Background
+
+MS in Computer Science, Illinois Institute of Technology.
+
+📫 Reach me on [LinkedIn](YOUR_LINKEDIN_URL)
